@@ -1,3 +1,12 @@
+# Overview
+Most pull requests that come in will be to add or change a single .json file that defines source data file and how to transform it. There are 2 stages of reviewing the json file, looking at it, and then attempting to build the file.
+
+This repository contains both code and data, but the code in the pull request may be out of date, so the code from the master branch must be used when attempting to build the file.
+
+# Prerequisites
+* Clone the OpenHuntingData repository and make sure submodules are up to date. This will be the copy of the code that you will run.
+
+# Reviewing a data pull request
 * Go to pull requests page https://github.com/OpenBounds/OpenHuntingData/pulls
 * Select a pull request to review
 * There are some automated tests that run on the pull request, if the tests have not passed, dont proceed with further steps.
@@ -13,11 +22,11 @@
        ```
        git clone git@github.com:backpkr1/OpenHuntingData.git --branch add-US-TN-all
        ```
-* Go into the directory `cd OpenHuntingData`
+* Go into the directory that contains your working code `cd OpenHuntingData`
 * Identify the file that the pull request is trying to add, this can be found by selecting the "Files Changed" tab on the issues page.
 * Run the process script on the new or changed file. The first argument to the script is the file to process, the second is the directory to write the output to.
     ```
-    python ./scripts/process.py sources/US/TN/all.json generated
+    python ./scripts/process.py /path/to/pull/request/sources/US/TN/all.json generated
     ```
 * The processing script may return an error. There are several possible classes of errors:
     * URL is invalid because it was entered incorrectly.
