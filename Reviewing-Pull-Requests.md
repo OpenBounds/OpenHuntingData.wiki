@@ -25,6 +25,7 @@ This repository contains both code and data, but the code in the pull request ma
 * Go into the directory that contains your working code `cd OpenHuntingData`
 * Identify the file that the pull request is trying to add, this can be found by selecting the "Files Changed" tab on the issues page.
 * Run the process script on the new or changed file. The first argument to the script is the file to process, the second is the directory to write the output to.
+    
     ```
     python ./scripts/process.py /path/to/pull/request/sources/US/TN/all.json generated
     ```
