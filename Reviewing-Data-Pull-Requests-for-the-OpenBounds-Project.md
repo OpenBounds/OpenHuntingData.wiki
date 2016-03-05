@@ -1,5 +1,5 @@
 # Overview
-Most pull requests will be to add or change a single JSON file that defines the URL of a geospatial data source, and how to transform that source data into GeoJSON format. Reviewing a data pull request for this project involves three stages:  (1) reviewing the request manually to retrieve the name of the JSON file to process, (2) executing the python script that builds the GeoJSON file from the original source data noted in the JSON file, and (3) reviewing the output.
+Most pull requests will be for adding or changing a single JSON file that defines the URL of a geospatial data source, and how to transform that source data into GeoJSON format. Reviewing a data pull request for this project involves three stages:  (1) reviewing the request manually to retrieve the name of the JSON file to process, (2) executing the python script that builds the GeoJSON file from the original source data noted in the JSON file, and (3) reviewing the output.
 
 This repository contains both code and data. Because the code in the pull request’s branch may be out of date, the code from the master branch must be used when attempting to build the file.
 
@@ -10,7 +10,7 @@ This repository contains both code and data. Because the code in the pull reques
 * Go to the list of pull requests at https://github.com/OpenBounds/OpenHuntingData/pulls
 * Select a pull request to review
 
-Note: There are some automated tests that run on each pull request. If a request hasn’t passed these preliminary tests (as indicated by a red “x” in the list of pull requests), do not proceed further. Choose a different request that has passed the tests (as indicated by a green checkmark).
+Note: There are some automated tests that run on each pull request. If a request hasn’t passed these preliminary tests (as indicated by a red “x” in the list of requests), do not proceed further. Choose a different request that has passed the tests (as indicated by a green checkmark).
 
 # Clone the Associated Branch
 
@@ -25,19 +25,19 @@ Note: There are some automated tests that run on each pull request. If a request
        ```
        git clone git@github.com:backpkr1/OpenHuntingData.git --branch add-US-TN-all
        ```
-    When cloning via HTTPS, use the URL associated with the requesting user’s forked repository:
+    If you are cloning via HTTPS, use the URL associated with the requesting user’s forked repository. For example:
 
        ```
        git clone https://github.com/backpkr1/OpenHuntingData.git --branch add-US-TN-all
        ```
 
-* Most requests will come from one of these two forks:
+* Most requests will originate from one of these two forks:
 
     * https://github.com/backpkr1/OpenHuntingData.git 
     * https://github.com/kdough03/OpenHuntingData.git 
 
 # Stage 1: Retrieve the Name of the JSON File to Process
-* Identify the JSON file the pull request is trying to add. You can find this information at the end of the pull request’s name. For example, for the request named “add US/TN/all.json,” the name of the file it is requesting to add is “all.json.”
+* Identify the JSON file the pull request is trying to add. You can find this information at the end of the pull request's name. For example, for the request named “add US/TN/all.json,” the file it is requesting to add is “all.json.”
 
 # Stage 2: Execute the Python Script that Builds the GeoJSON File
 
