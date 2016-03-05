@@ -69,7 +69,7 @@ Done. Processed to generated/US/MT/antelope.geojson
         1. The original data source's file type is not supported.
         2. The file does not have correct georeferencing.
         3. There were multiple files in the download, and the file to open was not specified.
-            * To correct this error, specify the name of the shapefile to open in the JSON file.
+            * To correct this error, specify the name of the shapefile to open in the JSON file:
                 * Review the JSON code on the GitHub page for the pull request, under the "Files Changed" tab.
                 * Copy the URL listed there.
                 * Visit the URL in your browser and download the data manually. 
@@ -86,8 +86,8 @@ Done. Processed to generated/US/MT/antelope.geojson
 # Stage 3: Review the Output
 
 * Open the output file in the GIS program of your choice, and check the data for errors.
-    1. Ensure that features have the correct attributes (ID and name fields for hunt districts or game management units).
-    2. Ensure that features are in their correct locations by superimposing them on a base map. If the georeferencing in the source file was incorrect, they could display in the wrong locations.
+    * Ensure that features have the correct attributes (ID and name fields for hunt districts or game management units).
+    * Ensure that features are in their correct locations by superimposing them on a base map. If the georeferencing in the source file was incorrect, they could display in the wrong locations.
 
 # Merge the Pull Request
 
