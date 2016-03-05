@@ -61,7 +61,7 @@ Done. Processed to generated/US/MT/antelope.geojson
 There are several classes of potential errors:
 * The URL for the source data is invalid because it was entered incorrectly.
 * The ID or name field was not specified in the pull request.    
-* File not found error. These errors have three possible causes:
+* File not found error. This error can have one of three possible causes:
     1. The URL was a temporary URL generated for the original user, and has since expired.
     2. The URL was entered incorrectly.
     3. The file has moved, or is defunct.
