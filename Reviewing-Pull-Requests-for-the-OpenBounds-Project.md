@@ -25,6 +25,12 @@ Note: There are some automated tests that run on each pull request. If a request
        ```
        git clone git@github.com:backpkr1/OpenHuntingData.git --branch add-US-TN-all
        ```
+* When cloning via HTTPS, use the URL associated with the requesting user’s forked repository:
+
+       ```
+       git clone https://github.com/backpkr1/OpenHuntingData.git --branch add-US-TN-all
+       ```
+
 Most requests will come from one of these two forks:
 
 * https://github.com/backpkr1/OpenHuntingData.git 
