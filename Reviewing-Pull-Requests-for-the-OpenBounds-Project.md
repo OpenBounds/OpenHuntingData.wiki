@@ -42,7 +42,7 @@ Note: There are some automated tests that run on each pull request. If a request
 # Stage 2: Execute the Python Script that Builds the GeoJSON File
 
 * Navigate to the directory containing your working code from the master branch (`cd OpenHuntingData`)
-*Run the python process script on the pull request’s JSON file. The first argument to the script is the path to the JSON file it will process. The second argument is the directory to which the output should be written (for this project, the output directory is “generated”).
+* Run the python process script on the pull request’s JSON file. The first argument to the script is the path to the JSON file it will process. The second argument is the directory to which the output should be written (for this project, the output directory is “generated”).
     
     ```
     python ./scripts/process.py /path/to/pull/request/sources/US/TN/all.json generated
