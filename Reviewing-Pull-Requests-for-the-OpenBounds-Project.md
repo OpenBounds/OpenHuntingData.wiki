@@ -58,28 +58,28 @@ Done. Processed to generated/US/MT/antelope.geojson
 
 # Potential Processing Errors
 
-* There are several classes of potential errors:
-    * The URL for the source data is invalid because it was entered incorrectly.
-    * The ID or name field was not specified in the pull request.    
-    * File not found error. These errors have three possible causes:
-        1. The URL was a temporary URL generated for the original user, and has since expired.
-        2. The URL was entered incorrectly.
-        3. The file has moved, or is defunct.
-    * The file was downloaded, but could not be opened. This error has several possible causes:
-        1. The original data source's file type is not supported.
-        2. The file does not have correct georeferencing.
-        3. There were multiple files in the download, and the file to open was not specified.
-            * To correct this error, specify the name of the shapefile to open in the JSON file:
-                * Review the JSON code on the GitHub page for the pull request, under the "Files Changed" tab.
-                * Copy the URL listed there.
-                * Visit the URL in your browser and download the data manually. 
-                * Unzip the data and review the shapefiles in your GIS program to determine which one should be used.
-                * Add the following sample code to the second line of the JSON file:
+There are several classes of potential errors:
+* The URL for the source data is invalid because it was entered incorrectly.
+* The ID or name field was not specified in the pull request.    
+* File not found error. These errors have three possible causes:
+    1. The URL was a temporary URL generated for the original user, and has since expired.
+    2. The URL was entered incorrectly.
+    3. The file has moved, or is defunct.
+* The file was downloaded, but could not be opened. This error has several possible causes:
+    1. The original data source's file type is not supported.
+    2. The file does not have correct georeferencing.
+    3. There were multiple files in the download, and the file to open was not specified.
+        * To correct this error, specify the name of the shapefile to open in the JSON file:
+            * Review the JSON code on the GitHub page for the pull request, under the "Files Changed" tab.
+            * Copy the URL listed there.
+            * Visit the URL in your browser and download the data manually. 
+            * Unzip the data and review the shapefiles in your GIS program to determine which one should be used.
+            * Add the following sample code to the second line of the JSON file:
                     
-                    ```
-                    “filenameInZip” : “FilenameOfShapefileToUse”, 
-                    ```
-                * Attempt to re-run the python code
+                ```
+                “filenameInZip” : “FilenameOfShapefileToUse”, 
+                ```
+            * Attempt to re-run the python code
 
 * If there was a processing error you are unable to fix, document it by adding a comment to the pull request page.
 
