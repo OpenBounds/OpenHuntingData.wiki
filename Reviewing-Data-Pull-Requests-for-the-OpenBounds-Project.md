@@ -1,5 +1,5 @@
 # Overview
-Most pull requests will be for adding or changing a single JSON file that defines the URL of a geospatial data source, and how to transform that source data into GeoJSON format. Reviewing a data pull request for this project involves three stages:  (1) reviewing the request manually to retrieve the name of the JSON file to process, (2) executing the python script that builds the GeoJSON file from the original source data noted in the JSON file, and (3) reviewing the output.
+Most pull requests will be for adding or changing a single JSON file that defines the URL of a geospatial data source, and specifies how to transform that source data into GeoJSON format. Reviewing a data pull request for this project involves three stages:  (1) reviewing the request manually to retrieve the name of the JSON file to process, (2) executing the python script that builds the GeoJSON file from the original source data noted in the JSON file, and (3) reviewing the output.
 
 This repository contains both code and data. Because the code in the pull request’s branch may be out of date, the code from the master branch must be used when attempting to build the file.
 
