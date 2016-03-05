@@ -31,7 +31,7 @@ Note: There are some automated tests that run on each pull request. If a request
        git clone https://github.com/backpkr1/OpenHuntingData.git --branch add-US-TN-all
        ```
 
-*Most requests will come from one of these two forks:
+* Most requests will come from one of these two forks:
 
     * https://github.com/backpkr1/OpenHuntingData.git 
     * https://github.com/kdough03/OpenHuntingData.git 
