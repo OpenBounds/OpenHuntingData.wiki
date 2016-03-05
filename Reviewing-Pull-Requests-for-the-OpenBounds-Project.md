@@ -61,11 +61,11 @@ Done. Processed to generated/US/MT/antelope.geojson
 * There are several classes of potential errors:
     * The URL for the source data is invalid because it was entered incorrectly.
     * The ID or name field was not specified in the pull request.    
-* File not found error. These errors have three possible causes:
+    * File not found error. These errors have three possible causes:
         1. The URL was a temporary URL generated for the original user, and has since expired.
         2. The URL was entered incorrectly.
         3. The file has moved, or is defunct.
-* The file was downloaded, but could not be opened. There are several possible reasons for receiving this error.
+    * The file was downloaded, but could not be opened. There are several possible reasons for receiving this error.
         1. The original data source's file type is not supported.
         2. The file does not have correct georeferencing.
         3. There were multiple files in the download, and the file to open was not specified. This error will display as “Exception: found multiple files in zip file”.
