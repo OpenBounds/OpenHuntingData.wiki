@@ -37,7 +37,7 @@ Note: There are some automated tests that run on each pull request. If a request
     * https://github.com/kdough03/OpenHuntingData.git 
 
 # Stage 1: Retrieve the Name of the JSON File to Process
-* Identify the JSON file the pull request is trying to add. You can find this information at the end of the pull request’s name. For example, for the PR named “add US/TN/all.json,” the name of the file it is requesting to add is “all.json.”
+* Identify the JSON file the pull request is trying to add. You can find this information at the end of the pull request’s name. For example, for the request named “add US/TN/all.json,” the name of the file it is requesting to add is “all.json.”
 
 # Stage 2: Execute the Python Script that Builds the GeoJSON File
 
