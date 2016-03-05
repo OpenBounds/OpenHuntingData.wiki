@@ -65,7 +65,7 @@ There are several classes of potential errors:
     1. The URL was a temporary URL generated for the original user, and has since expired.
     2. The URL was entered incorrectly.
     3. The file has moved, or is defunct.
-* The file was downloaded, but could not be opened. This error has several possible causes:
+* The file was downloaded, but could not be opened. This error can have several possible causes:
     1. The original data source's file type is not supported.
     2. The file does not have correct georeferencing.
     3. There were multiple files in the download, and the file to open was not specified.
