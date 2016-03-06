@@ -72,7 +72,7 @@ There are several classes of potential errors:
             * Review the JSON code on the pull request's GitHub page, under the "Files Changed" tab.
             * Copy the URL listed there.
             * Visit the URL in your browser and download the data manually. 
-            * Unzip the data and review the shapefiles in your GIS program to determine which one should be. used.
+            * Unzip the data and review the shapefiles in your GIS program to determine which one should be used.
             * Add the following sample code to the second line of the JSON file:
                     
                 ```
