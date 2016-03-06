@@ -85,8 +85,8 @@ There are several classes of potential errors:
 # Stage 3: Review the Output
 
 * Open the output file in the GIS program of your choice and check the data for errors.
-    * Ensure that features have the correct attributes (ID and name fields for hunt districts or game management units).
-    * Ensure that features are in their correct locations by superimposing them on a base map. If the georeferencing in the source file is incorrect, they could display in the wrong locations.
+    * Ensure that features have the correct attributes (i.e., ID and name fields for hunt districts or game management units).
+    * Ensure that features are in their correct locations by superimposing them on a base map. If the georeferencing in the source file is incorrect, they may appear in the wrong locations.
 
 # Merge the Pull Request
 
