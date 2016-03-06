@@ -80,7 +80,7 @@ There are several classes of potential errors:
                 ```
             * Attempt to run the python code again.
 
-* If you are unable to correct a processing error, document the error by adding a comment to the pull request page.
+* If you are unable to correct a processing error, document the error by adding a comment to the pull request's GitHub page.
 
 # Stage 3: Review the Output
 
