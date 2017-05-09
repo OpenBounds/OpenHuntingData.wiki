@@ -6,7 +6,7 @@ This repository contains both code and data. Because the code in the pull reques
 # Prerequisites
 * Clone the OpenHuntingData repository and ensure that its submodules are up-to-date (git pull | git submodule init | git submodule update). The submodules contain the copy of the python code that you will run.
 
-# Choose a Data Pull Request to Review.
+# Choose a Data Pull Request to Review
 * Go to the list of pull requests at https://github.com/OpenBounds/OpenHuntingData/pulls.
 * Select a pull request to review.
 
